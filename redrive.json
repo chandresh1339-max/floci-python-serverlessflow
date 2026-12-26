@@ -1,0 +1,3 @@
+{
+  RedrivePolicy {deadLetterTargetArnarnawssqsus-east-1000000000000orders-dlq,maxReceiveCount3}
+}
